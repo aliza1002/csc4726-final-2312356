@@ -1,0 +1,2 @@
+30 2 * * * /home/aliza/csc4726-final-2312356/backup.sh sales356
+30 2 * * * /home/aliza/csc4726-final-2312356/backup.sh hr356
